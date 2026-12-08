@@ -31,12 +31,12 @@
 		<dc:title id="title">The Maltese Falcon</dc:title>
 		<meta property="file-as" refines="#title">Maltese Falcon, The</meta>
 		<dc:subject id="subject-1">Spade, Sam (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Private investigators--California--San Francisco--Fiction</dc:subject>
-		<dc:subject id="subject-3">San Francisco (Calif.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Private investigators--California--San Francisco--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008110037</meta>
+		<dc:subject id="subject-3">San Francisco (Calif.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008111424</meta>
 		<meta property="schema:genre">Fiction</meta>
